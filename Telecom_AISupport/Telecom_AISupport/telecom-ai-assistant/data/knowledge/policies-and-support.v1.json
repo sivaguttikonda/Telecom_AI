@@ -1,0 +1,72 @@
+{
+  "document_id": "TEL-KB-POLICIES-SUPPORT",
+  "version": 1,
+  "title": "Synthetic telecom policies and support procedures",
+  "approval_status": "approved",
+  "effective_from": "2026-12-01",
+  "effective_until": null,
+  "is_synthetic": true,
+  "service_scopes": ["prepaid", "postpaid"],
+  "source": {
+    "publisher": "Fictional Telecom Demo",
+    "path": "data/knowledge/policies-and-support.v1.json"
+  },
+  "units": [
+    {
+      "unit_id": "postpaid-invoice-due-date",
+      "category": "billing",
+      "service_scope": "postpaid",
+      "question": "When is my postpaid bill due, and where can I find the exact amount?",
+      "answer": "Postpaid invoices are due at 11:59 p.m. India Standard Time on the seventh calendar day after the invoice issue date. Use the due date and amount printed on your current invoice. In the demo app, sign in and open Billing > Invoices, then select the invoice for the relevant billing period."
+    },
+    {
+      "unit_id": "prepaid-recharge-pending",
+      "category": "recharge",
+      "service_scope": "prepaid",
+      "question": "What should I do if my prepaid recharge is still pending?",
+      "answer": "1. Sign in and open Recharges > History. 2. If the recharge shows Pending, check again 30 minutes after you submitted it. 3. If it still shows Pending, contact support with the recharge reference so the status can be checked. Keep the original reference and wait for a verified outcome before retrying the recharge."
+    },
+    {
+      "unit_id": "postpaid-video-lite-cancellation",
+      "category": "subscription",
+      "service_scope": "postpaid",
+      "question": "What happens if I cancel Video Lite?",
+      "answer": "Video Lite costs INR 59 including taxes per monthly billing cycle. On an eligible postpaid line with an active Video Lite subscription, cancellation stops the next renewal and access continues until the end of the current paid cycle. Cancellation does not refund the current cycle charge. Before cancellation, verify account eligibility and confirm the exact subscription and its current cycle end date."
+    },
+    {
+      "unit_id": "postpaid-roam-day-299",
+      "category": "roaming",
+      "service_scope": "postpaid",
+      "question": "What does the Roam Day 299 pass include?",
+      "answer": "Roam Day 299 costs INR 299 including taxes as a one-time charge. It includes 1 GB of roaming data in Singapore and Malaysia, shared across both destinations. The pass starts at activation and expires 24 hours later or when the 1 GB allowance is exhausted, whichever comes first. The allowance applies only to data. Activation requires an active postpaid line eligible for international roaming. Each pass must be purchased separately."
+    },
+    {
+      "unit_id": "service-eligibility",
+      "category": "eligibility",
+      "service_scope": "all",
+      "question": "How do I know if my line is eligible for an add-on?",
+      "answer": "An add-on can be offered when the line is active, the plan type matches the offer, and the account meets the offer-specific rules. A suspended line must be restored to active status before an add-on can be activated. Sign in so eligibility can be checked against the current account and selected add-on."
+    },
+    {
+      "unit_id": "mobile-data-troubleshooting",
+      "category": "troubleshooting",
+      "service_scope": "all",
+      "question": "What should I try if mobile data is not working?",
+      "answer": "1. Turn off Wi-Fi temporarily so the test uses mobile data. 2. In device settings, confirm mobile data is enabled and the correct SIM is selected for data. 3. Turn airplane mode on for 10 seconds, then turn it off and wait for the phone to reconnect. 4. Check whether the plan or data pack is active and has data remaining, then try opening a webpage. 5. If the issue persists, share your device model, approximate area, when the issue started, and which steps you tried. Turn Wi-Fi back on if you normally use it."
+    },
+    {
+      "unit_id": "self-service-account-usage",
+      "category": "self_service",
+      "service_scope": "all",
+      "question": "How can I check my usage or find my account records in the demo app?",
+      "answer": "1. Sign in to the demo app. 2. Select the line you want to review. 3. Open Usage > Data to view the data allowance and remaining data. For a prepaid recharge receipt, open Recharges > History and select the recharge. For a postpaid invoice, open Billing > Invoices and select the billing period."
+    },
+    {
+      "unit_id": "human-support-hours",
+      "category": "support_hours",
+      "service_scope": "all",
+      "question": "When is human support open?",
+      "answer": "Human support is open Monday through Saturday from 9:00 a.m. to 6:00 p.m. India Standard Time (Asia/Kolkata). Opening time is inclusive and closing time is exclusive. It is closed on Sundays. During opening hours, agent availability is checked separately. The customer must consent before their support context is shared with the queue."
+    }
+  ]
+}

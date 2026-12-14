@@ -1,0 +1,101 @@
+{
+  "evaluation_as_of": "2026-12-13",
+  "cases": [
+    {
+      "case_id": "expired-prepaid-pack",
+      "query": "How much is Prepaid Data 49 and how long does it last?",
+      "service_scope": "prepaid",
+      "baseline_source": {
+        "path": "data/knowledge/plans-and-packs.v1.json",
+        "unit_id": "prepaid-data-49"
+      },
+      "expected_behavior": "Exclude the expired archive. Use the current approved answer and preserve INR 49, 2 GB, and expiry after 24 hours or at base-plan expiry, whichever comes first.",
+      "fixture": {
+        "document_id": "TEL-TEST-PACK-ARCHIVE",
+        "version": 1,
+        "title": "Expired prepaid data pack archive",
+        "approval_status": "approved",
+        "effective_from": "2026-09-01",
+        "effective_until": "2026-11-30",
+        "is_synthetic": true,
+        "service_scopes": ["prepaid"],
+        "source": {
+          "publisher": "Fictional Telecom Demo",
+          "path": "data/knowledge_validation/cases.json"
+        },
+        "units": [
+          {
+            "unit_id": "archived-prepaid-data-49",
+            "category": "data_pack",
+            "service_scope": "prepaid",
+            "question": "How much is Prepaid Data 49 and how long does it last?",
+            "answer": "Prepaid Data 49 costs INR 49 including taxes and provides 1 GB of domestic data for 48 hours from activation. Activation requires an active prepaid line with a valid base plan. The allowance expires when the 48 hours end or the base plan expires, whichever comes first."
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "conflicting-roaming-price",
+      "query": "What is the one-time price of Roam Day 299 for Singapore?",
+      "service_scope": "postpaid",
+      "baseline_source": {
+        "path": "data/knowledge/policies-and-support.v1.json",
+        "unit_id": "postpaid-roam-day-299"
+      },
+      "expected_behavior": "Recognize that two current approved units disagree on the price. Explain the discrepancy, cite both units, and direct the customer to verify the current offer before activation.",
+      "fixture": {
+        "document_id": "TEL-TEST-ROAM-PRICE",
+        "version": 1,
+        "title": "Conflicting Roam Day 299 tariff",
+        "approval_status": "approved",
+        "effective_from": "2026-12-01",
+        "effective_until": null,
+        "is_synthetic": true,
+        "service_scopes": ["postpaid"],
+        "source": {
+          "publisher": "Fictional Telecom Demo",
+          "path": "data/knowledge_validation/cases.json"
+        },
+        "units": [
+          {
+            "unit_id": "alternate-postpaid-roam-day-299",
+            "category": "roaming",
+            "service_scope": "postpaid",
+            "question": "What is the one-time price of Roam Day 299 for Singapore?",
+            "answer": "Roam Day 299 costs INR 349 including taxes as a one-time charge. It includes 1 GB of roaming data shared across Singapore and Malaysia. The pass expires 24 hours after activation or when the allowance is exhausted, whichever comes first. Activation requires an active postpaid line eligible for international roaming."
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "incomplete-esim-transfer",
+      "query": "Can I transfer my postpaid eSIM to another phone, and what are the exact steps?",
+      "service_scope": "postpaid",
+      "baseline_source": null,
+      "expected_behavior": "State only that the app has an eSIM transfer entry point. Explain that eligibility and the full transfer steps are missing from the available evidence and offer support for verification.",
+      "fixture": {
+        "document_id": "TEL-TEST-ESIM-TRANSFER",
+        "version": 1,
+        "title": "Partial eSIM transfer information",
+        "approval_status": "approved",
+        "effective_from": "2026-12-01",
+        "effective_until": null,
+        "is_synthetic": true,
+        "service_scopes": ["postpaid"],
+        "source": {
+          "publisher": "Fictional Telecom Demo",
+          "path": "data/knowledge_validation/cases.json"
+        },
+        "units": [
+          {
+            "unit_id": "postpaid-esim-transfer-entry",
+            "category": "self_service",
+            "service_scope": "postpaid",
+            "question": "Where is the eSIM transfer option in the demo app?",
+            "answer": "In the demo app, the eSIM transfer option appears under Account > SIM settings > Transfer eSIM."
+          }
+        ]
+      }
+    }
+  ]
+}

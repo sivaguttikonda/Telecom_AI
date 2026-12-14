@@ -1,0 +1,37 @@
+{
+  "document_id": "TEL-KB-PLANS-PACKS",
+  "version": 1,
+  "title": "Synthetic telecom plans and data packs",
+  "approval_status": "approved",
+  "effective_from": "2026-12-01",
+  "effective_until": null,
+  "is_synthetic": true,
+  "service_scopes": ["prepaid", "postpaid"],
+  "source": {
+    "publisher": "Fictional Telecom Demo",
+    "path": "data/knowledge/plans-and-packs.v1.json"
+  },
+  "units": [
+    {
+      "unit_id": "prepaid-starter-199",
+      "category": "plan",
+      "service_scope": "prepaid",
+      "question": "What does Prepaid Starter 199 include?",
+      "answer": "Prepaid Starter 199 costs INR 199 including taxes. It includes 1 GB of domestic data per day and unlimited domestic voice calls for 28 days from activation. Unused daily data expires at the end of each day at 11:59 p.m. India Standard Time. The plan is available to active prepaid lines and does not renew automatically."
+    },
+    {
+      "unit_id": "postpaid-essential-399",
+      "category": "plan",
+      "service_scope": "postpaid",
+      "question": "What does Postpaid Essential 399 include?",
+      "answer": "Postpaid Essential 399 costs INR 399 per monthly billing cycle, excluding taxes. It includes 40 GB of domestic data and unlimited domestic voice calls per billing cycle. Unused data expires at the end of the billing cycle. The plan is available to eligible active postpaid lines. Final eligibility is checked against the account before a plan change."
+    },
+    {
+      "unit_id": "prepaid-data-49",
+      "category": "data_pack",
+      "service_scope": "prepaid",
+      "question": "Who can activate the Prepaid Data 49 pack, and how long does it last?",
+      "answer": "Prepaid Data 49 costs INR 49 including taxes and adds 2 GB of domestic data for 24 hours from activation. Activation requires an active prepaid line with a valid base plan. Unused pack data expires at the end of the 24-hour period or when the base plan expires, whichever comes first. The pack does not extend base-plan validity and does not renew automatically."
+    }
+  ]
+}

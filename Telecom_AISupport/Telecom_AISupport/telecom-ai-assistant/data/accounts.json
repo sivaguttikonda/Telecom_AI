@@ -1,0 +1,84 @@
+{
+  "is_synthetic": true,
+  "snapshot_date": "2026-12-13",
+  "currency": "INR",
+  "accounts": [
+    {
+      "customer_ref": "CUST-DEMO-001",
+      "account_id": "ACC-DEMO-001",
+      "service_type": "prepaid",
+      "state": "active",
+      "plan_ref": "prepaid-starter-199",
+      "base_plan_expires_at": "2026-12-28T10:00:00+05:30",
+      "prepaid_balance_minor": 12500,
+      "remaining_data_mb": 650,
+      "invoices": [],
+      "subscriptions": [],
+      "eligibility": {
+        "activate_data_pack": {"eligible": true, "reason": "active_prepaid_base_plan"},
+        "activate_roaming": {"eligible": false, "reason": "requires_postpaid_line"},
+        "cancel_video_lite": {"eligible": false, "reason": "no_active_video_lite"}
+      }
+    },
+    {
+      "customer_ref": "CUST-DEMO-002",
+      "account_id": "ACC-DEMO-002",
+      "service_type": "postpaid",
+      "state": "active",
+      "plan_ref": "postpaid-essential-399",
+      "base_plan_expires_at": null,
+      "prepaid_balance_minor": null,
+      "remaining_data_mb": 28500,
+      "invoices": [
+        {
+          "invoice_id": "INV-DEMO-002-01",
+          "issued_on": "2026-11-10",
+          "due_on": "2026-11-17",
+          "status": "paid",
+          "amount_minor": 47082,
+          "outstanding_minor": 0
+        },
+        {
+          "invoice_id": "INV-DEMO-002-02",
+          "issued_on": "2026-12-10",
+          "due_on": "2026-12-17",
+          "status": "open",
+          "amount_minor": 52982,
+          "outstanding_minor": 52982
+        }
+      ],
+      "subscriptions": [
+        {
+          "subscription_id": "SUB-DEMO-002-01",
+          "product_ref": "postpaid-video-lite-cancellation",
+          "name": "Video Lite",
+          "status": "active",
+          "cycle_ends_at": "2027-01-01T00:00:00+05:30",
+          "renews_automatically": true
+        }
+      ],
+      "eligibility": {
+        "activate_data_pack": {"eligible": false, "reason": "requires_prepaid_line"},
+        "activate_roaming": {"eligible": true, "reason": "active_postpaid_roaming_eligible"},
+        "cancel_video_lite": {"eligible": true, "reason": "active_video_lite_subscription"}
+      }
+    },
+    {
+      "customer_ref": "CUST-DEMO-003",
+      "account_id": "ACC-DEMO-003",
+      "service_type": "prepaid",
+      "state": "suspended",
+      "plan_ref": "prepaid-starter-199",
+      "base_plan_expires_at": "2026-12-10T10:00:00+05:30",
+      "prepaid_balance_minor": 0,
+      "remaining_data_mb": 0,
+      "invoices": [],
+      "subscriptions": [],
+      "eligibility": {
+        "activate_data_pack": {"eligible": false, "reason": "line_suspended"},
+        "activate_roaming": {"eligible": false, "reason": "line_suspended"},
+        "cancel_video_lite": {"eligible": false, "reason": "line_suspended"}
+      }
+    }
+  ]
+}
